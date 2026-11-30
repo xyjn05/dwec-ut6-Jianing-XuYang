@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Práctica UT6 · Tablero de tareas</title>
+  <link rel="stylesheet" href="../base.css">
+  <style>body{max-width:1000px}
+  #tablero{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+  .columna{background:#f2f4f5;border-radius:8px;padding:.8rem;min-height:200px}
+  .columna.sobre{outline:3px dashed #0f766e}
+  .columna ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+  .tarjeta{background:#fff;border:1px solid #c9d3d6;border-radius:6px;padding:.5rem}
+  .tarjeta .acciones{display:flex;gap:.3rem;margin-top:.4rem}
+  .tarjeta button{padding:.15rem .5rem}
+  .barra{display:flex;gap:1rem;flex-wrap:wrap;align-items:end}</style>
+</head>
+<body>
+  <h1>Tablero de tareas</h1>
+  <div class="barra">
+    <form id="form-tarea">
+      <label for="nueva">Nueva tarea <kbd>n</kbd></label><br>
+      <input id="nueva" name="nueva" maxlength="60" autocomplete="off">
+      <button type="submit">Añadir</button>
+      <span id="error" role="alert"></span>
+    </form>
+    <div>
+      <label for="filtro">Filtrar <kbd>/</kbd></label><br>
+      <input id="filtro" type="search" autocomplete="off">
+    </div>
+    <label><input type="checkbox" id="atajos" checked> Atajos de teclado activos</label>
+    <button id="ayuda-btn" type="button">Ayuda <kbd>?</kbd></button>
+  </div>
+
+  <div id="tablero">
+    <section class="columna" data-columna="pendiente" aria-labelledby="t-pendiente">
+      <h2 id="t-pendiente">Pendiente (<span data-contador="pendiente">0</span>)</h2><ul></ul>
+    </section>
+    <section class="columna" data-columna="curso" aria-labelledby="t-curso">
+      <h2 id="t-curso">En curso (<span data-contador="curso">0</span>)</h2><ul></ul>
+    </section>
+    <section class="columna" data-columna="hecha" aria-labelledby="t-hecha">
+      <h2 id="t-hecha">Hecha (<span data-contador="hecha">0</span>)</h2><ul></ul>
+    </section>
+  </div>
+
+  <p id="anuncios" class="oculto-visual" role="status" aria-live="polite"></p>
+
+  <dialog id="ayuda">
+    <h2>Atajos de teclado</h2>
+    <ul><li><kbd>n</kbd> nueva tarea</li><li><kbd>/</kbd> filtrar</li><li><kbd>?</kbd> esta ayuda</li><li><kbd>Esc</kbd> cerrar</li></ul>
+    <form method="dialog"><button>Cerrar</button></form>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>

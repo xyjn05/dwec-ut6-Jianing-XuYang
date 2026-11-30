@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 2 · Panel de eventos del lienzo</title>
+  <link rel="stylesheet" href="../base.css">
+  <style>#lienzo{height:180px;background:#f2f4f5;border:2px solid #0f766e;border-radius:8px;display:grid;place-items:center;user-select:none}
+  #lienzo.resaltado{background:#e6f2f1;border-style:dashed}dl{display:grid;grid-template-columns:11rem 1fr;gap:.2rem}dt{font-weight:600}</style>
+</head>
+<body>
+  <h1>Panel de eventos del lienzo</h1>
+  <div id="lienzo">Mueve el ratón · doble clic · Alt + clic</div>
+  <dl class="caja">
+    <dt>último evento</dt><dd id="tipo">—</dd>
+    <dt>posición en la ventana</dt><dd id="ventana">—</dd>
+    <dt>posición en el lienzo</dt><dd id="lienzo-pos">—</dd>
+    <dt>tecla (key / code)</dt><dd id="tecla">—</dd>
+  </dl>
+  <form id="buscar"><label>Buscar <input name="q"></label> <button>Buscar</button></form>
+  <p id="mensaje" role="status"></p>
+  <script src="script.js"></script>
+</body>
+</html>

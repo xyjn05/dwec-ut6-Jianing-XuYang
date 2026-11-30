@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 1 · Marcador de baloncesto</title>
+  <link rel="stylesheet" href="../base.css">
+  <style>.marcador{display:grid;grid-template-columns:1fr 1fr;gap:1rem;text-align:center}.equipo{border:2px solid #c9d3d6;border-radius:8px;padding:1rem}
+  .equipo.gana{border-color:#0f766e;background:#e6f2f1}.puntos{font-size:3rem;font-weight:700;display:block}</style>
+</head>
+<body>
+  <h1>Marcador de baloncesto</h1>
+  <div class="marcador">
+    <section class="equipo" id="equipo-local"><h2>Local</h2><output class="puntos" id="local">0</output>
+      <button type="button" data-equipo="local" data-puntos="1">+1</button>
+      <button type="button" data-equipo="local" data-puntos="2">+2</button>
+      <button type="button" data-equipo="local" data-puntos="3">+3</button></section>
+    <section class="equipo" id="equipo-visitante"><h2>Visitante</h2><output class="puntos" id="visitante">0</output>
+      <button type="button" data-equipo="visitante" data-puntos="1">+1</button>
+      <button type="button" data-equipo="visitante" data-puntos="2">+2</button>
+      <button type="button" data-equipo="visitante" data-puntos="3">+3</button></section>
+  </div>
+  <p><button type="button" id="deshacer">Deshacer última canasta</button> <button type="button" id="reiniciar">Reiniciar partido</button></p>
+  <p id="aviso" role="status" aria-live="polite"></p>
+  <script src="script.js"></script>
+</body>
+</html>

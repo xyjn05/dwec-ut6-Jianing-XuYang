@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 8 · Centro de avisos</title>
+  <link rel="stylesheet" href="../base.css">
+  <style>header{display:flex;justify-content:space-between;align-items:center}#contador{background:#b42318;color:#fff;border-radius:999px;padding:.1rem .6rem}
+  #primera{background:#e6f2f1}#avisos li{padding:.2rem 0}</style>
+</head>
+<body>
+  <header><h1>Aula virtual</h1><p>🔔 <span id="contador">0</span></p></header>
+  <p id="primera" class="caja" hidden>Tienes avisos nuevos. Los verás aquí abajo.</p>
+  <section class="caja" id="modulos">
+    <h2>Simular avisos de los módulos</h2>
+    <button type="button" data-tipo="mensaje" data-texto="Nuevo mensaje de tu tutora">Mensaje</button>
+    <button type="button" data-tipo="tarea" data-texto="La tarea de eventos vence mañana">Tarea</button>
+    <button type="button" data-tipo="nota" data-texto="Ya está publicada la nota de la UT5">Nota</button>
+  </section>
+  <p><button type="button" id="silenciar">Silenciar avisos</button></p>
+  <ul id="avisos"></ul>
+  <p id="lector" class="oculto-visual" role="status" aria-live="polite"></p>
+  <script src="script.js"></script>
+</body>
+</html>

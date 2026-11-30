@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 6 · Autoguardado de apuntes</title>
+  <link rel="stylesheet" href="../base.css">
+  <style>textarea{width:100%;font:inherit}</style>
+</head>
+<body>
+  <h1>Apuntes con autoguardado</h1>
+  <label for="apuntes">Tus apuntes</label>
+  <textarea id="apuntes" rows="6"></textarea>
+  <p><button type="button" id="guardar-ya">Guardar ahora</button></p>
+  <p>Pulsaciones: <b id="n-input">0</b> · guardados: <b id="n-guardados">0</b></p>
+  <p id="estado" role="status" aria-live="polite">Sin cambios</p>
+  <script src="script.js"></script>
+</body>
+</html>

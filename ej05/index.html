@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 5 · Películas favoritas</title>
+  <link rel="stylesheet" href="../base.css">
+  <style>#peliculas li{display:flex;gap:.4rem;align-items:center;padding:.3rem 0}#peliculas li span{flex:1}#peliculas li.fav span::after{content:" ★";color:#e6945a}</style>
+</head>
+<body>
+  <h1>Mis películas</h1>
+  <form id="form-peli"><label for="titulo">Película</label> <input id="titulo" name="titulo" required> <button>Añadir</button></form>
+  <p>Favoritas: <strong id="favoritas">0</strong></p>
+  <ul id="peliculas" class="caja">
+    <li><span>Amélie</span>
+      <button type="button" data-accion="favorita" aria-pressed="false">Favorita</button>
+      <button type="button" data-accion="subir" aria-label="Subir Amélie"><span aria-hidden="true">↑</span></button>
+      <button type="button" data-accion="quitar" aria-label="Quitar Amélie"><span aria-hidden="true">✕</span></button></li>
+    <li><span>El laberinto del fauno</span>
+      <button type="button" data-accion="favorita" aria-pressed="false">Favorita</button>
+      <button type="button" data-accion="subir" aria-label="Subir El laberinto del fauno"><span aria-hidden="true">↑</span></button>
+      <button type="button" data-accion="quitar" aria-label="Quitar El laberinto del fauno"><span aria-hidden="true">✕</span></button></li>
+  </ul>
+  <script src="script.js"></script>
+</body>
+</html>

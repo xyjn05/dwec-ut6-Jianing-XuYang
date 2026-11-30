@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 3 · El recorrido en un menú</title>
+  <link rel="stylesheet" href="../base.css">
+  <style>#menu,#lista,#item{border:2px solid #0f766e;border-radius:8px;padding:.6rem;margin:.4rem;list-style:none}#menu{background:#e6f2f1}</style>
+</head>
+<body>
+  <h1>¿Por dónde pasa el clic?</h1>
+  <p><label><input type="checkbox" id="capturar"> Escuchar también en captura en <b>menu</b></label>
+     <label><input type="checkbox" id="parar"> Detener la propagación en <b>item</b></label></p>
+  <nav id="menu">menu (nav)
+    <ul id="lista">lista (ul)
+      <li id="item">item (li) · <a id="enlace" href="https://developer.mozilla.org/">enlace (a)</a></li>
+    </ul>
+  </nav>
+  <button type="button" id="limpiar">Limpiar</button>
+  <ol id="registro" class="caja"></ol>
+  <script src="script.js"></script>
+</body>
+</html>

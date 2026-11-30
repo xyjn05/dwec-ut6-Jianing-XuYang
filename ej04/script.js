@@ -1,0 +1,8 @@
+/**
+ * Ejercicio 4 · Reserva de mesa
+ * Autor/a: 
+ * Qué hace este fichero: 
+ */
+document.addEventListener('DOMContentLoaded', () => {
+  // Escribe aquí tu código. Comenta cada paso explicando POR QUÉ lo haces así.
+});

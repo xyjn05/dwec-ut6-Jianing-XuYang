@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 7 · Preguntas frecuentes en acordeón</title>
+  <link rel="stylesheet" href="../base.css">
+  <style>#faq h3{margin:0}.faq-boton{width:100%;text-align:left;border-radius:0;border:0;border-bottom:1px solid #c9d3d6;padding:.7rem}
+  .faq-boton[aria-expanded="true"]{background:#e6f2f1}.faq-boton::after{content:" +";float:right}.faq-boton[aria-expanded="true"]::after{content:" −"}
+  .faq-panel{padding:.5rem 1rem}</style>
+</head>
+<body>
+  <h1>Preguntas frecuentes de la matrícula</h1>
+  <label><input type="checkbox" id="solo-una" checked> Solo una respuesta abierta a la vez</label>
+  <div id="faq" class="caja">
+    <h3><button type="button" class="faq-boton" id="p1" aria-expanded="false" aria-controls="r1">¿Cuándo es el plazo de matrícula?</button></h3>
+    <div class="faq-panel" id="r1" role="region" aria-labelledby="p1" hidden><p>Del 1 al 15 de julio.</p></div>
+    <h3><button type="button" class="faq-boton" id="p2" aria-expanded="false" aria-controls="r2">¿Qué documentos necesito?</button></h3>
+    <div class="faq-panel" id="r2" role="region" aria-labelledby="p2" hidden><p>DNI, título académico y una foto.</p></div>
+    <h3><button type="button" class="faq-boton" id="p3" aria-expanded="false" aria-controls="r3">¿Puedo convalidar módulos?</button></h3>
+    <div class="faq-panel" id="r3" role="region" aria-labelledby="p3" hidden><p>Sí, presentando la solicitud en secretaría.</p></div>
+    <h3><button type="button" class="faq-boton" id="p4" aria-expanded="false" aria-controls="r4">¿Hay turno de tarde?</button></h3>
+    <div class="faq-panel" id="r4" role="region" aria-labelledby="p4" hidden><p>Solo en el primer curso.</p></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
